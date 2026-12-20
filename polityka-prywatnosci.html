@@ -6,7 +6,7 @@
 </head>
 <body>
 <h1>AudioPółka – polityka prywatności</h1>
-<p>Ostatnia zmiana: 20 grudnia 2026. Wydawca aplikacji: INFO ENGLISH Tomasz Szymański, ul. Królów Polskich 5C/24, 02-496 Warszawa. Kontakt: <a href="mailto:info.english@wp.eu">info.english@wp.eu</a>.</p>
+<p>Ostatnia zmiana: 20 grudnia 2026. Wydawca aplikacji: INFO ENGLISH Tomasz Szymański, ul. Królów Polskich 5C/24, 02-496 Warszawa. Kontakt: <button class="em" type="button" style="background:none;border:0;padding:0;font:inherit;color:#0b6aa8;text-decoration:underline;cursor:pointer">pokaż adres e-mail</button>.</p>
 
 <h2>Krótko</h2>
 <p>AudioPółka nie ma konta, reklam ani analityki. Nie zbieramy i nie wysyłamy do siebie żadnych danych o Tobie. Wszystko, co aplikacja zapisuje (postęp słuchania, zakładki, statystyki, ustawienia), zostaje na Twoim telefonie.</p>
@@ -31,5 +31,10 @@
 
 <hr>
 <h1>AudioPółka – Privacy policy (English)</h1>
-<p>AudioPółka has no accounts, ads or analytics. We do not collect or receive any personal data. Listening progress, bookmarks, statistics and settings stay on your device. The app reads audio files on your phone and, in the folder you choose, cover images; it can save a cover file and a progress backup there. Internet is only used when you search for a cover: the book title (and possibly author or series name) is sent to public book catalogues (Apple iTunes Search, Open Library, Google Books). Sync works over your local Wi-Fi or a file you export yourself; there is no server. Bluetooth is only used to resume playback when your chosen car or headphones connect. Uninstalling the app removes all its data. Contact: info.english@wp.eu.</p>
+<p>AudioPółka has no accounts, ads or analytics. We do not collect or receive any personal data. Listening progress, bookmarks, statistics and settings stay on your device. The app reads audio files on your phone and, in the folder you choose, cover images; it can save a cover file and a progress backup there. Internet is only used when you search for a cover: the book title (and possibly author or series name) is sent to public book catalogues (Apple iTunes Search, Open Library, Google Books). Sync works over your local Wi-Fi or a file you export yourself; there is no server. Bluetooth is only used to resume playback when your chosen car or headphones connect. Uninstalling the app removes all its data. Contact: <button class="em" type="button" style="background:none;border:0;padding:0;font:inherit;color:#0b6aa8;text-decoration:underline;cursor:pointer">show e-mail address</button>.</p>
+<script>
+document.querySelectorAll('.em').forEach(function(b){b.addEventListener('click',function(){
+var u=[105,110,102,111,46,101,110,103,108,105,115,104],d=[119,112,46,101,117],a=String.fromCharCode.apply(null,u)+String.fromCharCode(64)+String.fromCharCode.apply(null,d);
+var l=document.createElement('a');l.href='mail'+'to:'+a;l.textContent=a;l.className=b.dataset.cls||'';b.replaceWith(l);});});
+</script>
 </body></html>

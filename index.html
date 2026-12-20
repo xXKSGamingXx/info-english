@@ -68,6 +68,7 @@ h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.4px;line-height:1.2;margin-
 .contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
 .mail{display:inline-block;margin-top:22px;font-size:20px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:2px;color:var(--ink)}
 .mail:hover{color:var(--acc2)}
+button.mail{background:none;border:0;border-bottom:2px solid var(--acc);font:inherit;font-size:20px;font-weight:600;color:var(--ink);cursor:pointer;padding:0 0 2px}
 dl{border:1px solid var(--line);border-radius:10px;overflow:hidden}
 dl div{display:grid;grid-template-columns:130px 1fr;padding:14px 22px;border-bottom:1px solid var(--line);font-size:15px}
 dl div:last-child{border-bottom:0}
@@ -167,7 +168,7 @@ html[lang=en] [data-en]{display:revert}
   <div>
     <div class="eyebrow d"><span data-pl>Kontakt</span><span data-en>Contact</span></div>
     <h2><span data-pl>Napisz do nas</span><span data-en>Get in touch</span></h2>
-    <a class="mail" href="mailto:info.english@wp.eu">info.english@wp.eu</a>
+    <button class="mail em" data-cls="mail" type="button"><span data-pl>Pokaż adres e-mail</span><span data-en>Show e-mail address</span></button>
   </div>
   <dl>
     <div><dt><span data-pl>Firma</span><span data-en>Company</span></dt><dd>„INFO ENGLISH” Tomasz Szymański</dd></div>
@@ -189,6 +190,11 @@ pl.onclick=()=>setLang('pl');en.onclick=()=>setLang('en');
 let s;try{s=localStorage.lang}catch(e){}
 setLang(s||((navigator.language||'pl').toLowerCase().startsWith('pl')?'pl':'en'));
 y.textContent=new Date().getFullYear();
+</script>
+<script>
+document.querySelectorAll('.em').forEach(function(b){b.addEventListener('click',function(){
+var u=[105,110,102,111,46,101,110,103,108,105,115,104],d=[119,112,46,101,117],a=String.fromCharCode.apply(null,u)+String.fromCharCode(64)+String.fromCharCode.apply(null,d);
+var l=document.createElement('a');l.href='mail'+'to:'+a;l.textContent=a;l.className=b.dataset.cls||'';b.replaceWith(l);});});
 </script>
 </body>
 </html>
