@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- GOOGLE_SITE_VERIFICATION -->
+<title>Info English Tomasz Szymański</title>
+<meta name="description" content="Info English Tomasz Szymański, Warszawa. Doradztwo w zakresie cyberbezpieczeństwa, gry i aplikacje.">
+<style>
+:root{--navy:#0f1b2d;--navy2:#16263d;--ink:#18222f;--muted:#5d6878;--line:#e2e6eb;--bg:#f5f7fa;--acc:#2a7de1;--acc2:#1a5fb4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:var(--acc2)}
+.w{max-width:1080px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+header .w{display:flex;align-items:center;gap:28px;height:64px}
+.brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:700;font-size:17px;letter-spacing:.3px}
+.mark{width:32px;height:32px;border:1.5px solid #fff;border-radius:6px;display:grid;place-items:center;font-size:13px;font-weight:700;letter-spacing:.5px}
+nav{margin-left:auto;display:flex;gap:26px;font-size:15px}
+nav a{color:#c3cbd6;text-decoration:none}
+nav a:hover{color:#fff}
+.lang{display:flex;font-size:12px;font-weight:600}
+.lang button{background:none;border:1px solid rgba(255,255,255,.25);color:#c3cbd6;padding:4px 9px;cursor:pointer;font:inherit}
+.lang button:first-child{border-radius:5px 0 0 5px}.lang button:last-child{border-radius:0 5px 5px 0;border-left:0}
+.lang button.on{background:#fff;color:var(--navy);border-color:#fff}
+
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px}
+.hero .w{position:relative;padding-top:96px;padding-bottom:104px}
+.eyebrow{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:#8fb6e8;font-weight:600}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.1;font-weight:700;letter-spacing:-.8px;margin:16px 0 20px;max-width:760px}
+.hero p{font-size:18px;color:#c3cbd6;max-width:600px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none}
+.btn.p{background:var(--acc);color:#fff}.btn.p:hover{background:var(--acc2)}
+.btn.o{border:1px solid rgba(255,255,255,.35);color:#fff}.btn.o:hover{border-color:#fff}
+
+section{padding:80px 0}
+.head{max-width:640px;margin-bottom:40px}
+h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.4px;line-height:1.2;margin-top:8px}
+.head p{color:var(--muted);margin-top:12px}
+.eyebrow.d{color:var(--acc2)}
+
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.box{border:1px solid var(--line);border-radius:10px;padding:34px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.box:hover{border-color:#c9d3df;box-shadow:0 8px 28px -18px rgba(15,27,45,.35)}
+.ico{width:44px;height:44px;border-radius:8px;background:#eaf2fc;color:var(--acc2);display:grid;place-items:center;margin-bottom:20px}
+.box h3{font-size:20px;margin-bottom:10px}
+.box p{color:var(--muted)}
+.box ul{list-style:none;margin-top:20px;border-top:1px solid var(--line)}
+.box li{padding:10px 0;border-bottom:1px solid var(--line);font-size:15px;display:flex;gap:10px}
+.box li:before{content:"";width:6px;height:6px;margin-top:9px;background:var(--acc);flex:none}
+.box li:last-child{border-bottom:0}
+
+.alt{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.app{display:flex;gap:26px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px}
+.app img{width:88px;height:88px;border-radius:20px;flex:none}
+.app h3{font-size:20px}
+.app p{color:var(--muted);margin:4px 0 12px}
+.app a{font-size:15px;font-weight:600;text-decoration:none}
+.app a:hover{text-decoration:underline}
+
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:48px;align-items:start}
+.mail{display:inline-block;margin-top:22px;font-size:20px;font-weight:600;text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:2px;color:var(--ink)}
+.mail:hover{color:var(--acc2)}
+dl{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+dl div{display:grid;grid-template-columns:130px 1fr;padding:14px 22px;border-bottom:1px solid var(--line);font-size:15px}
+dl div:last-child{border-bottom:0}
+dl div:nth-child(odd){background:var(--bg)}
+dt{color:var(--muted)}
+
+footer{background:var(--navy);color:#97a3b3;font-size:14px;padding:30px 0}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer a{color:#c3cbd6;text-decoration:none}footer a:hover{color:#fff}
+
+@media(max-width:780px){
+  nav{display:none}.lang{margin-left:auto}
+  .svc,.contact{grid-template-columns:1fr}
+  .contact{gap:30px}
+  section{padding:60px 0}
+  .hero .w{padding-top:64px;padding-bottom:72px}
+  .box{padding:26px}
+  .app{flex-direction:column;align-items:flex-start}
+  dl div{grid-template-columns:100px 1fr;padding:13px 16px}
+}
+[data-en]{display:none}
+html[lang=en] [data-pl]{display:none}
+html[lang=en] [data-en]{display:revert}
+</style>
+</head>
+<body>
+
+<header><div class="w">
+  <a class="brand" href="#"><span class="mark">IE</span>Info English</a>
+  <nav>
+    <a href="#uslugi"><span data-pl>Usługi</span><span data-en>Services</span></a>
+    <a href="#aplikacje"><span data-pl>Aplikacje</span><span data-en>Apps</span></a>
+    <a href="#kontakt"><span data-pl>Kontakt</span><span data-en>Contact</span></a>
+  </nav>
+  <div class="lang"><button id="pl" class="on">PL</button><button id="en">EN</button></div>
+</div></header>
+
+<div class="hero"><div class="w">
+  <div class="eyebrow">Info English · <span data-pl>Warszawa</span><span data-en>Warsaw</span></div>
+  <h1>Cybersecurity consulting &amp; Game industry</h1>
+  <p data-pl>Dostarczamy i pomagamy wdrażać systemy Cybersecurity dla sieci IT i OT. Tworzymy też gry i aplikacje.</p>
+  <p data-en>We supply and help deploy cybersecurity systems for IT and OT networks. We also make games and apps.</p>
+  <div class="btns">
+    <a class="btn p" href="#kontakt"><span data-pl>Kontakt</span><span data-en>Contact us</span></a>
+    <a class="btn o" href="#uslugi"><span data-pl>Usługi</span><span data-en>Services</span></a>
+  </div>
+</div></div>
+
+<section id="uslugi"><div class="w">
+  <div class="head">
+    <div class="eyebrow d"><span data-pl>Usługi</span><span data-en>Services</span></div>
+    <h2><span data-pl>Czym się zajmujemy</span><span data-en>What we do</span></h2>
+  </div>
+  <div class="svc">
+    <div class="box">
+      <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.4 7.5 9.5 4.4-1.1 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+      <h3>Cybersecurity consulting</h3>
+      <p data-pl>Promowanie i sprzedaż systemów Cybersecurity do sieci IT, OT oraz hybrydowych systemów informatycznych. Pomoc we wdrożeniach sieciowych systemów Cybersecurity.</p>
+      <p data-en>Promotion and sale of cybersecurity systems for IT, OT and hybrid networks. Support with deploying network cybersecurity systems.</p>
+      <ul>
+        <li><span data-pl>Systemy Cybersecurity dla sieci IT</span><span data-en>Cybersecurity systems for IT networks</span></li>
+        <li><span data-pl>Ochrona sieci OT i systemów hybrydowych</span><span data-en>Protection of OT and hybrid networks</span></li>
+        <li><span data-pl>Pomoc we wdrożeniach</span><span data-en>Deployment support</span></li>
+      </ul>
+    </div>
+    <div class="box">
+      <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M7 10v4M5 12h4"/><circle cx="16" cy="11" r=".8" fill="currentColor"/><circle cx="18" cy="13" r=".8" fill="currentColor"/></svg></div>
+      <h3>Game industry</h3>
+      <p data-pl>Projektujemy i programujemy gry oraz aplikacje, a potem sami je wydajemy.</p>
+      <p data-en>We design and build games and apps, and publish them ourselves.</p>
+      <ul>
+        <li><span data-pl>Gry i aplikacje na Androida</span><span data-en>Android games and apps</span></li>
+        <li><span data-pl>Gry przeglądarkowe</span><span data-en>Browser games</span></li>
+        <li><span data-pl>Publikacja w Google Play</span><span data-en>Publishing on Google Play</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="aplikacje" class="alt"><div class="w">
+  <div class="head">
+    <div class="eyebrow d"><span data-pl>Aplikacje</span><span data-en>Apps</span></div>
+    <h2><span data-pl>Nasze aplikacje</span><span data-en>Our apps</span></h2>
+  </div>
+  <div class="app">
+    <img src="audiopolka.png" alt="AudioPółka">
+    <div>
+      <h3>AudioPółka</h3>
+      <p data-pl>Odtwarzacz audiobooków z plików zapisanych w telefonie. Bez reklam i bez zakładania konta.</p>
+      <p data-en>An audiobook player for files stored on your phone. No ads and no account needed.</p>
+      <a href="polityka-prywatnosci.html"><span data-pl>Polityka prywatności →</span><span data-en>Privacy policy →</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section id="kontakt"><div class="w contact">
+  <div>
+    <div class="eyebrow d"><span data-pl>Kontakt</span><span data-en>Contact</span></div>
+    <h2><span data-pl>Napisz do nas</span><span data-en>Get in touch</span></h2>
+    <a class="mail" href="mailto:info.english@wp.eu">info.english@wp.eu</a>
+  </div>
+  <dl>
+    <div><dt><span data-pl>Firma</span><span data-en>Company</span></dt><dd>„INFO ENGLISH” Tomasz Szymański</dd></div>
+    <div><dt><span data-pl>Adres</span><span data-en>Address</span></dt><dd>ul. Królów Polskich 5C/24<br>02-496 Warszawa<span data-en>, Poland</span></dd></div>
+    <div><dt>NIP</dt><dd>5421916650</dd></div>
+    <div><dt>REGON</dt><dd>052139536</dd></div>
+  </dl>
+</div></section>
+
+<footer><div class="w">
+  <span>© <span id="y">2026</span> „INFO ENGLISH” Tomasz Szymański</span>
+  <a href="polityka-prywatnosci.html"><span data-pl>Polityka prywatności</span><span data-en>Privacy policy</span></a>
+</div></footer>
+
+<script>
+const r=document.documentElement;
+function setLang(l){r.lang=l;pl.classList.toggle('on',l==='pl');en.classList.toggle('on',l==='en');try{localStorage.lang=l}catch(e){}}
+pl.onclick=()=>setLang('pl');en.onclick=()=>setLang('en');
+let s;try{s=localStorage.lang}catch(e){}
+setLang(s||((navigator.language||'pl').toLowerCase().startsWith('pl')?'pl':'en'));
+y.textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
